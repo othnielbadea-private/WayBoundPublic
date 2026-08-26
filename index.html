@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WayBound Privacy Statement</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; color: #1c2621; line-height: 1.6; background: #F5F6F2; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  .updated { color: #6b7770; font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 17px; margin-top: 32px; margin-bottom: 10px; color: #1F6F5C; border-bottom: 1px solid #e0e4de; padding-bottom: 6px; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  a { color: #1F6F5C; }
+  footer { margin-top: 40px; font-size: 13px; color: #6b7770; }
+</style>
+</head>
+<body>
+<h1>WayBound Privacy Statement</h1>
+<p class="updated">Last updated: August 2026</p>
+
+<p>Adara Solutions, LLC (&ldquo;we,&rdquo; &ldquo;us&rdquo;) built WayBound to be a personal RV trip log, not a data-collection product. This statement explains, plainly, what that means in practice.</p>
+
+<h2>We don't track you</h2>
+<p>WayBound contains no analytics software, no advertising SDKs, and no behavioral tracking of any kind. We do not know how often you open this app, which screens you visit, or how you use it. We do not sell, rent, or share your information with advertisers, data brokers, or any other third party for marketing purposes &mdash; we have nothing to sell, because we don't collect it in the first place.</p>
+
+<h2>Where your data lives</h2>
+<p>Every trip, campground, RV document, checklist, and setting you enter is stored locally on your device, in your device's own local storage. There is no central database where your trip history is collected or aggregated for our own use. You can always make a backup file yourself &mdash; from Settings &gt; Data &gt; Export Data &mdash; and you decide where that file goes.</p>
+<p>On Trailblazer and Basecamp plans, you can optionally turn on Cloud Backup, which does upload a backup of your data &mdash; but only once you explicitly set it up, and only after you set an encryption passphrase known only to you. Every backup is encrypted on your device before it's uploaded; we cannot read it, and if you lose your passphrase, neither can you. Cloud Backup is entirely opt-in and off by default.</p>
+
+<h2>Signing in</h2>
+<p>WayBound offers two ways to use the app: signing in with a Google account, or continuing as a Guest with no account at all. If you sign in with Google, authentication is handled by Firebase Authentication (a Google service), which receives your name, email address, and profile photo in order to identify your session. If you continue as a Guest, none of that information is collected or shared &mdash; no account, no identity, nothing tied to you.</p>
+
+<h2>Third-party services used on demand</h2>
+<p>A small number of features send specific, limited information to named third-party services, only at the moment you use that feature &mdash; never automatically, never in the background:</p>
+<ul>
+  <li><strong>Campground address lookup</strong> sends the address or name you enter to Google's Geocoding and Places APIs, to find or confirm a location.</li>
+  <li><strong>Weather</strong> sends a campground's coordinates to Open-Meteo, to retrieve a forecast or historical weather.</li>
+  <li><strong>Driving Estimate</strong> sends your saved Home Base location and your destination to Google's Maps Routes API, to calculate distance and travel time.</li>
+  <li><strong>Calendar Sync</strong> (Basecamp, opt-in only) writes trip events directly to a calendar already on your device, using your device's own calendar app &mdash; this data stays on your device and is never sent to us.</li>
+  <li><strong>Cloud Backup</strong> (Trailblazer/Basecamp, opt-in only) uploads your encrypted backup file to Firebase Cloud Storage (a Google service), so it can be restored on another device signed into the same account. WayBound only ever uploads the encrypted result &mdash; never your unencrypted data or your passphrase.</li>
+</ul>
+<p>Each of these sends only the specific information that feature needs to function, and only when you actively use it. None of them are tracking mechanisms, and none retain a profile of you across requests as far as we control.</p>
+
+<h2>On-device diagnostic log</h2>
+<p>WayBound keeps a local troubleshooting log on your device, used only to help diagnose problems if something goes wrong. This log never leaves your device automatically. If you choose to share it &mdash; for troubleshooting help, for example &mdash; that only happens when you explicitly tap &ldquo;Share Log File,&rdquo; and you choose where it goes.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Your data remains on your device for as long as you keep the app installed, or until you delete it yourself via Settings &gt; Data &gt; Clear All Data, which permanently erases everything stored locally. Uninstalling the app has the same effect.</p>
+
+<h2>Children's privacy</h2>
+<p>WayBound is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2>Security</h2>
+<p>We take reasonable measures to protect the limited information involved in sign-in and third-party lookups, but no method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+
+<h2>Changes to this statement</h2>
+<p>If this statement changes, we'll update the date above. Continued use of the app after a change means you accept the update.</p>
+
+<h2>Contact</h2>
+<p>Questions about this statement can be directed to Adara Solutions, LLC at <a href="mailto:waybound@adarasolutions.net">waybound@adarasolutions.net</a>.</p>
+
+<footer>&copy; 2026 Adara Solutions, LLC. All rights reserved.</footer>
+</body>
+</html>
